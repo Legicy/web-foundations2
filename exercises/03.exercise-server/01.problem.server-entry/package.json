@@ -1,0 +1,10 @@
+{
+  "name": "exercises_03_exercise-server_01_problem_server-entry",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server.js",
+    "start": "bun server.js",
+    "test": "node --test"
+  }
+}

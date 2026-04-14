@@ -1,0 +1,10 @@
+{
+  "name": "exercises_03_exercise-server_04_problem_safe-paths",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server.js",
+    "start": "bun server.js",
+    "test": "node --test"
+  }
+}
